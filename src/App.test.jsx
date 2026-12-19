@@ -6,14 +6,6 @@ import generoReducer from './features/genero/generoSlice';
 import usuariosReducer from './features/usuarios/usuariosSlice';
 import App from './App';
 
-beforeEach(() => {
-  jest.spyOn(Math, 'random').mockReturnValue(0.5);
-});
-
-afterEach(() => {
-  jest.restoreAllMocks();
-});
-
 function renderApp() {
   const store = configureStore({
     reducer: { catalogo: catalogoReducer, genero: generoReducer, usuarios: usuariosReducer },

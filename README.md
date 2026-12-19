@@ -98,8 +98,7 @@ npm run test:e2e:open # abre la interfaz interactiva de Cypress
 ```
 
 El script `scripts/cypress-e2e.mjs` levanta Vite (`vite --mode e2e`) y ejecuta
-Cypress automáticamente. En modo `e2e` se desactiva el fallo 500 aleatorio del
-mock de GraphQL para garantizar determinismo.
+Cypress automáticamente contra los mocks deterministas de MSW.
 
 - `cypress/e2e/catalogo.cy.js`: catálogo por defecto, límite de 10 libros,
   copias prestadas/disponibles, usuarios con préstamos activos y estado vacío.

@@ -7,14 +7,6 @@ import CatalogoPage from '../CatalogoPage';
 
 const api = graphql.link('*/graphql');
 
-beforeEach(() => {
-  jest.spyOn(Math, 'random').mockReturnValue(0.5);
-});
-
-afterEach(() => {
-  jest.restoreAllMocks();
-});
-
 describe('CatalogoPage', () => {
   test('carga Ciencia Ficción por defecto mostrando un máximo de 10 libros de 14', async () => {
     renderWithProviders(<CatalogoPage />);

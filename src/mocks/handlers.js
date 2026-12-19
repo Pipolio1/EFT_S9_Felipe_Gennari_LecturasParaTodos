@@ -11,8 +11,6 @@ import {
 
 const api = graphql.link('*/graphql');
 
-const RANDOM_FAILURE_ENABLED = import.meta.env.MODE !== 'e2e';
-
 export const handlers = [
   // REST: catálogo resumido de libros con conteo de copias.
   http.get('*/api/libros', async () => {
@@ -36,13 +34,6 @@ export const handlers = [
   // mantienen copias prestadas, en una única consulta anidada.
   api.query('GetLibrosPorGenero', async ({ variables }) => {
     await delay(800);
-
-    if (RANDOM_FAILURE_ENABLED && Math.random() < 0.1) {
-      return HttpResponse.json(
-        { errors: [{ message: 'Error interno del servidor', extensions: { code: 'INTERNAL_SERVER_ERROR' } }] },
-        { status: 500, statusText: 'Internal Server Error' }
-      );
-    }
 
     const { genero, limite = 10 } = variables;
 
