@@ -6,6 +6,8 @@ Frontend II — PFY2202). Integra **React Router 7**, **Redux Toolkit**, **Tailw
 mocks de backend con **MSW** (REST y GraphQL) y una suite completa de pruebas
 unitarias (**Jest + React Testing Library**) y end-to-end (**Cypress**).
 
+**Demo en vivo:** https://pipolio1.github.io/EFT_S9_Felipe_Gennari_LecturasParaTodos/
+
 ## Características
 
 - **Catálogo de libros por género (`/`)**:
